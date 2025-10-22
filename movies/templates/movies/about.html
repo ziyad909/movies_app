@@ -1,0 +1,10 @@
+{% extends 'movies/_base.html'%}
+
+<html>
+     {%block content%}
+     <h1> My Favorite Genre Of Movies : "Drama & Action"</h1>
+        {% load static %}
+        <img style = "width:100px" src="{% static 'movies/landscape.avif'%}" alt="About me">
+     {% endblock%}
+
+</html>
